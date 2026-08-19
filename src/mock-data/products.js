@@ -1,0 +1,17 @@
+export const products = [
+  { id: 'p001', sku: 'GI-PIPE-2IN',      name: 'GI Pipe 2"',            unit: 'pcs',   category: 'Pipes' },
+  { id: 'p002', sku: 'GI-PIPE-1IN',      name: 'GI Pipe 1"',            unit: 'pcs',   category: 'Pipes' },
+  { id: 'p003', sku: 'PE-PIPE-63',       name: 'PE Pipe 63mm',          unit: 'm',     category: 'Pipes' },
+  { id: 'p004', sku: 'FLEX-HOSE-15',     name: 'Flexible Hose 15mm',    unit: 'pcs',   category: 'Pipes' },
+  { id: 'p005', sku: 'COMP-FIT',         name: 'Compression Fitting',   unit: 'pcs',   category: 'Fittings' },
+  { id: 'p006', sku: 'ELBOW-90',         name: 'Elbow Fitting 90°',     unit: 'pcs',   category: 'Fittings' },
+  { id: 'p007', sku: 'SADDLE-CLAMP',     name: 'Saddle Clamp',          unit: 'pcs',   category: 'Fittings' },
+  { id: 'p008', sku: 'BALL-VALVE-1.5',   name: 'Ball Valve 1.5"',       unit: 'pcs',   category: 'Valves' },
+  { id: 'p009', sku: 'GATE-VALVE',       name: 'Gate Valve',            unit: 'pcs',   category: 'Valves' },
+  { id: 'p010', sku: 'PRESS-REG',        name: 'Pressure Regulator',    unit: 'pcs',   category: 'Regulators' },
+  { id: 'p011', sku: 'GAS-METER',        name: 'Gas Meter',             unit: 'pcs',   category: 'Meters' },
+  { id: 'p012', sku: 'PTFE-TAPE',        name: 'PTFE Tape Roll',        unit: 'rolls', category: 'Accessories' },
+  { id: 'p013', sku: 'GAS-DETECTOR',     name: 'Gas Leak Detector',     unit: 'pcs',   category: 'Safety' },
+  { id: 'p014', sku: 'SAFETY-VALVE',     name: 'Safety Relief Valve',   unit: 'pcs',   category: 'Safety' },
+  { id: 'p015', sku: 'PIPE-WRAP',        name: 'Pipe Wrapping Tape',    unit: 'rolls', category: 'Accessories' },
+]

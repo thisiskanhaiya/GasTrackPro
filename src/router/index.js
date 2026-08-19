@@ -25,7 +25,9 @@ const routes = [
     children: [
       { path: 'dashboard', name: 'manager-dashboard', component: () => import('@/pages/manager/ManagerDashboard.vue') },
       { path: 'workers/:id', name: 'manager-worker-detail', component: () => import('@/pages/manager/WorkerDetails.vue') },
-      { path: 'sites/:id', name: 'manager-site-view', component: () => import('@/pages/manager/SiteView.vue') }
+      { path: 'sites/:id', name: 'manager-site-view', component: () => import('@/pages/manager/SiteView.vue') },
+      { path: 'users', name: 'manager-users', component: () => import('@/pages/manager/UserManagement.vue') },
+      { path: 'assign-inventory', name: 'manager-assign-inventory', component: () => import('@/pages/manager/AssignInventory.vue') }
     ]
   },
   {
